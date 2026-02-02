@@ -1,0 +1,46 @@
+{
+  "name": "Weather API",
+  "type": "api",
+  "description": "Get weather forecasts and current conditions",
+  "baseUrl": "https://api.open-meteo.com/v1",
+  "endpoints": [
+    {
+      "name": "forecast",
+      "path": "/forecast",
+      "method": "GET",
+      "description": "Get weather forecast for a location",
+      "parameters": [
+        {
+          "name": "latitude",
+          "type": "number",
+          "required": true,
+          "description": "Latitude of the location"
+        },
+        {
+          "name": "longitude",
+          "type": "number",
+          "required": true,
+          "description": "Longitude of the location"
+        },
+        {
+          "name": "current_weather",
+          "type": "boolean",
+          "required": false,
+          "description": "Include current weather conditions"
+        },
+        {
+          "name": "hourly",
+          "type": "string",
+          "required": false,
+          "description": "Hourly variables to include (e.g., temperature_2m,rain)"
+        },
+        {
+          "name": "daily",
+          "type": "string",
+          "required": false,
+          "description": "Daily variables to include (e.g., temperature_2m_max,temperature_2m_min)"
+        }
+      ]
+    }
+  ]
+}

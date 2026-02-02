@@ -1,0 +1,117 @@
+# GitHub Labels Configuration
+# Use with: gh label import labels.yml
+# Or create manually in GitHub Settings > Labels
+
+# Realms (Milestones)
+- name: "realm:1-foundations"
+  description: "Realm 1: Foundations - Setup, prompting, core tools"
+  color: "7C3AED"
+
+- name: "realm:2-navigation"
+  description: "Realm 2: Navigation - Exploration, search, context"
+  color: "10B981"
+
+- name: "realm:3-orchestration"
+  description: "Realm 3: Orchestration - Agents, parallelism, memory"
+  color: "F59E0B"
+
+- name: "realm:4-integration"
+  description: "Realm 4: Integration - MCP, custom tools, automation"
+  color: "0EA5E9"
+
+- name: "realm:5-mastery"
+  description: "Realm 5: Mastery - Building, teaching, capstone"
+  color: "EAB308"
+
+# Difficulty Levels
+- name: "difficulty:beginner"
+  description: "Suitable for beginners, minimal prerequisites"
+  color: "22C55E"
+
+- name: "difficulty:intermediate"
+  description: "Requires foundational knowledge"
+  color: "F97316"
+
+- name: "difficulty:advanced"
+  description: "Challenging, requires solid understanding"
+  color: "EF4444"
+
+# Content Types
+- name: "type:quest"
+  description: "Main learning quest"
+  color: "6366F1"
+
+- name: "type:bonus"
+  description: "Optional bonus challenge for extra XP"
+  color: "A855F7"
+
+- name: "type:bug"
+  description: "Problem with quest or curriculum"
+  color: "DC2626"
+
+- name: "type:discussion"
+  description: "Community question or discussion"
+  color: "64748B"
+
+- name: "type:enhancement"
+  description: "Suggestion for improvement"
+  color: "06B6D4"
+
+# Skills Practiced
+- name: "skill:prompting"
+  description: "Practices prompt crafting and communication"
+  color: "EC4899"
+
+- name: "skill:tools"
+  description: "Practices using Claude Code tools"
+  color: "8B5CF6"
+
+- name: "skill:navigation"
+  description: "Practices codebase exploration"
+  color: "14B8A6"
+
+- name: "skill:agents"
+  description: "Practices agent spawning and management"
+  color: "F43F5E"
+
+- name: "skill:integration"
+  description: "Practices external integrations"
+  color: "3B82F6"
+
+# Status
+- name: "good first issue"
+  description: "Great for newcomers to the curriculum"
+  color: "7DD3FC"
+
+- name: "help wanted"
+  description: "Community help welcome"
+  color: "FBBF24"
+
+- name: "needs review"
+  description: "Quest needs review or testing"
+  color: "FB923C"
+
+# XP Indicators
+- name: "xp:100"
+  description: "100 XP reward"
+  color: "E5E7EB"
+
+- name: "xp:150"
+  description: "150 XP reward"
+  color: "D1D5DB"
+
+- name: "xp:200"
+  description: "200 XP reward"
+  color: "9CA3AF"
+
+- name: "xp:250"
+  description: "250 XP reward"
+  color: "6B7280"
+
+- name: "xp:300"
+  description: "300 XP reward"
+  color: "4B5563"
+
+- name: "xp:500"
+  description: "500 XP reward"
+  color: "374151"

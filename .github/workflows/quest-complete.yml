@@ -1,0 +1,40 @@
+name: Quest Completion Celebration
+
+on:
+  issues:
+    types: [closed]
+
+jobs:
+  celebrate:
+    if: contains(github.event.issue.labels.*.name, 'type: quest')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Add Celebration Comment
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const questTitle = context.payload.issue.title;
+            const issueNumber = context.payload.issue.number;
+
+            // Extract XP from issue body if present
+            const body = context.payload.issue.body || '';
+            const xpMatch = body.match(/XP Reward:\s*(\d+)/);
+            const xp = xpMatch ? xpMatch[1] : '???';
+
+            const message = `## Quest Complete!
+
+            Congratulations on completing **${questTitle}**!
+
+            **+${xp} XP earned**
+
+            Keep up the great work, adventurer. Your next quest awaits!
+
+            ---
+            *This message was automatically generated.*`;
+
+            github.rest.issues.createComment({
+              issue_number: issueNumber,
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              body: message
+            });

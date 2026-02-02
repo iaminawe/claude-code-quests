@@ -1,0 +1,17 @@
+name: Welcome New Learners
+
+on:
+  fork:
+
+jobs:
+  welcome:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Welcome Message
+        uses: actions/github-script@v7
+        with:
+          script: |
+            // This workflow runs when someone forks the repo
+            // Since we can't directly message the forker, this is mainly for logging
+            console.log('New learner has forked the repository!');
+            console.log('Fork created at: ' + new Date().toISOString());

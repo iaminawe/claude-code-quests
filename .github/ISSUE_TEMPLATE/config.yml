@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Discussions
+    url: https://github.com/YOUR_USERNAME/claude-code-quests/discussions
+    about: Ask questions, share tips, or connect with other learners
+  - name: Claude Code Documentation
+    url: https://docs.anthropic.com/claude-code
+    about: Official Claude Code documentation
